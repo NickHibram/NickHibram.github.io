@@ -1,0 +1,26 @@
+<section class="cv-shell" aria-labelledby="cv-title">
+  <div class="pdf-tools">
+    <h1 id="cv-title">Curriculum vitae</h1>
+    <div id="pdf-controls" hidden>
+      <div class="tool-group" aria-label="Page navigation">
+        <button type="button" id="previous-page" aria-label="Previous page" title="Previous page" disabled>‹</button>
+        <output id="page-status" aria-live="polite">1 / 2</output>
+        <button type="button" id="next-page" aria-label="Next page" title="Next page">›</button>
+      </div>
+      <div class="tool-group" aria-label="Zoom">
+        <button type="button" id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+        <button type="button" id="fit-width" title="Fit page width">Fit width</button>
+        <button type="button" id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+      </div>
+    </div>
+    <a class="pdf-download" id="pdf-file" href="../assets/nicholas-abram-cv.pdf" download="Nicholas-Abram-CV.pdf">Download PDF</a>
+  </div>
+  <div class="pdf-stage">
+    <div id="pdf-viewport" tabindex="0" role="region" aria-label="Curriculum vitae document">
+      <div class="pdfViewer"></div>
+    </div>
+    <object id="pdf-fallback" data="../assets/nicholas-abram-cv.pdf" type="application/pdf" aria-label="Nicholas Abram’s CV">
+      <p><a href="../assets/nicholas-abram-cv.pdf">Open Nicholas Abram’s CV</a></p>
+    </object>
+  </div>
+</section>

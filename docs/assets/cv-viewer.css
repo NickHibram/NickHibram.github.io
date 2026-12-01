@@ -1,0 +1,52 @@
+.cv-page { height: 100vh; height: 100dvh; min-height: 0; }
+.cv-page .masthead { flex: none; }
+.cv-page main { display: flex; min-height: 0; width: 100%; }
+.cv-page .footer { display: none; }
+.cv-shell { display: flex; flex: 1; flex-direction: column; min-width: 0; min-height: 0; }
+.pdf-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .45rem 1rem;
+  padding: .48rem max(1rem, calc((100vw - 1080px) / 2));
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+.pdf-tools h1 { font-size: 1.35rem; letter-spacing: -.035em; }
+#pdf-controls, .tool-group { display: flex; align-items: center; gap: .25rem; }
+#pdf-controls { gap: 1rem; }
+.tool-group + .tool-group { border-left: 1px solid var(--rule); padding-left: .8rem; }
+.tool-group button {
+  height: 36px;
+  min-width: 36px;
+  padding: 0 .4rem;
+  border: 0;
+  background: transparent;
+  border-radius: 4px;
+  color: var(--plum);
+  font: 1.35rem/1 var(--sans);
+  cursor: pointer;
+}
+.tool-group button:enabled:hover { background: #ede4e7; }
+.tool-group button:disabled { color: #a9a4a4; cursor: default; }
+#fit-width, #page-status, .pdf-download { font: 550 .9rem var(--sans); }
+#page-status { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pdf-stage { position: relative; flex: 1; min-height: 0; background: #e8e5e3; }
+#pdf-viewport, #pdf-fallback { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+#pdf-viewport { overflow: auto; overscroll-behavior: contain; }
+#pdf-fallback { background: #e8e5e3; }
+#pdf-fallback p { padding: 2rem; text-align: center; }
+#pdf-controls[hidden], #pdf-fallback[hidden] { display: none; }
+.pdf-stage .pdfViewer { padding: .7rem 0; }
+.pdf-stage .pdfViewer .page { box-sizing: content-box; }
+@media (min-width: 960px) {
+  .pdf-stage { max-width: 1080px; width: 100%; align-self: center; border-inline: 1px solid var(--rule); }
+  .cv-shell { background: #e8e5e3; }
+}
+@media (max-width: 680px) {
+  .pdf-tools { padding: .45rem 1rem; }
+  .pdf-tools h1 { font-size: 1.15rem; }
+  #pdf-controls { order: 3; width: 100%; justify-content: center; }
+  .pdf-stage .pdfViewer { padding: .3rem 0; }
+}

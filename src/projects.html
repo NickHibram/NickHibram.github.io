@@ -1,0 +1,109 @@
+<header class="page-head">
+  <h1 class="page-title">Projects</h1>
+</header>
+
+<div class="project-list">
+  <article class="project" id="caltech">
+    <img class="project-image" src="../assets/project-science.webp" alt="">
+    <div class="project-copy">
+      <p class="meta">Caltech · June 2026–present</p>
+      <h2>STRATA: An Agentic Training Architecture for Scientific Task Automation</h2>
+      <p>Advised by Dr. Yisong Yue</p>
+      <div class="paper-actions">
+        <details>
+          <summary>Abstract</summary>
+          <p>Scientists often recognize problems in a dataset that are difficult to capture in a written protocol. <strong>STRATA (Scientific Task, Rubric, and Agent Training Architecture)</strong> turns their examples, corrections, and feedback into reusable criteria for guiding and evaluating AI agents.</p>
+          <p>We evaluated STRATA on artifact removal in scalp and intracranial EEG recordings, a task that requires preserving meaningful neural activity. Across multiple datasets, STRATA generated executable cleaning procedures, evaluated the resulting signals, and revised its procedures in response to feedback. In a preliminary review, one neuroscience doctoral student rated selected signals cleaned by STRATA as fully clean. We are now studying how continued expert feedback, rubric refinement, and prompt optimization with GEPA affect rubric quality and agent performance.</p>
+        </details>
+        <a class="text-link" href="../publications/index.html#ai-data-technician">Related paper · AI Data Technician</a>
+      </div>
+    </div>
+  </article>
+  <article class="project" id="howard-mixed-reality">
+    <img class="project-image" src="../assets/project-howard-mixed-reality.webp" alt="" loading="lazy">
+    <div class="project-copy">
+      <p class="meta">Howard University · August 2025–present</p>
+      <h2>Making decisions under pressure in mixed reality</h2>
+      <p>Advised by Dr. Simone Smarr and Dr. Gloria Washington</p>
+      <div class="paper-actions">
+$augmented_reality_abstract
+        <a class="text-link" href="../publications/index.html#augmented-reality">Related paper on augmented-reality alerts</a>
+      </div>
+    </div>
+  </article>
+  <article class="project" id="stanford">
+    <img class="project-image" src="../assets/project-learning.webp" alt="" loading="lazy">
+    <div class="project-copy">
+      <p class="meta">Stanford University · June–August 2025</p>
+      <h2>Client order in federated XGBoost for income classification</h2>
+      <p>Advised by Dr. Sanmi Koyejo</p>
+      <div class="paper-actions">
+        <details>
+          <summary>Abstract</summary>
+          <p>I investigated how the order of client participation affects income classification in federated XGBoost. Each client represented a U.S. state and trained on local Census records. I varied the data partitioning strategy, the number of records assigned to each client, and the order in which clients participated in training.</p>
+          <p>For cyclic training, I sampled client sequences at random with and without replacement and used beam search to identify high- and low-performing sequences. I compared cyclic training with federated bagging and evaluated model performance using classification accuracy and area under the receiver operating characteristic curve (ROC AUC).</p>
+          <p>Classification accuracy ranged from 69.55% to 76.94% across the cyclic sequences identified by beam search. During cyclic training, the largest gains in accuracy often occurred when states with larger datasets entered the sequence. Federated bagging achieved approximately 80% accuracy, about three percentage points above the best cyclic sequence in this comparison.</p>
+        </details>
+        <a class="text-link" href="https://koyejolab.stanford.edu/research/">Koyejo lab research</a>
+      </div>
+    </div>
+  </article>
+  <article class="project" id="personalized-learning">
+    <img class="project-image" src="../assets/project-personalized-learning.webp" alt="" loading="lazy">
+    <div class="project-copy">
+      <p class="meta">Research proposal · AAAI 2025 Undergraduate Consortium</p>
+      <h2>Personalized Learning in Action: Exploring AI and Robotics for Early Childhood Education</h2>
+      <p>I proposed a five-group study to examine how lesson personalization and interaction with a social robot influence mathematics learning and engagement in kindergarten through fourth grade. The study design compares tablet-based lessons with lessons that incorporate a robot and uses pre- and post-tests to assess learning.</p>
+      <div class="paper-actions">
+$personalized_learning_abstract
+        <a class="text-link" href="https://ojs.aaai.org/index.php/AAAI/article/download/35325/37480">Read the published proposal (PDF)</a>
+      </div>
+    </div>
+  </article>
+  <article class="project" id="howard-maritime">
+    <img class="project-image" src="../assets/project-howard-maritime.webp" alt="" loading="lazy">
+    <div class="project-copy">
+      <p class="meta">Howard University · August 2024–May 2025</p>
+      <h2>Navigating the High Seas: Evaluating Zero-Shot Vision Language Models for Maritime Object Identification</h2>
+      <p>Advised by Saurav Aryal and Dr. Gloria Washington</p>
+      <div class="paper-actions">
+        <details>
+          <summary>Abstract</summary>
+          <p>In collaboration with the Office of Naval Research, we evaluated how well open-source vision–language models could recognize ships in maritime images without additional training on our dataset. We assembled more than 100 images spanning different vessel classes, nationalities, viewing angles, and levels of image quality. Using yes-or-no questions, we tested whether the models could detect a ship, distinguish its type, and identify its country of origin.</p>
+          <p>The models detected the presence of a ship more reliably than they distinguished similar vessel types or identified a ship’s country of origin.</p>
+        </details>
+      </div>
+    </div>
+  </article>
+  <article class="project" id="yale">
+    <img class="project-image" src="../assets/project-robotics.webp" alt="" loading="lazy">
+    <div class="project-copy">
+      <p class="meta">Yale University · June–July 2024</p>
+      <h2>Transmute-GPT for end-user robot programming</h2>
+      <p>Advised by Dr. Tesca Fitzgerald</p>
+      <div class="paper-actions">
+        <details>
+          <summary>Abstract</summary>
+          <p>Alchemist lets people with little or no programming experience give a robotic arm instructions in everyday language. A language model translates each request into code, but the code can contain errors or carry out a different action from the one the user intended.</p>
+          <p>We developed Transmute-GPT to check that translation. The framework generates a plan, checks it against the user’s request, generates and validates the code, and compares the code with the plan. These checks are designed to identify both execution errors and cases in which executable code specifies an unintended action.</p>
+        </details>
+        <a class="text-link" href="https://iqr.cs.yale.edu/members/nicholas-abram.html">Inquisitive Robotics Lab profile</a>
+      </div>
+    </div>
+  </article>
+  <article class="project" id="howard-question-answering">
+    <img class="project-image" src="../assets/project-howard-documents.webp" alt="" loading="lazy">
+    <div class="project-copy">
+      <p class="meta">Howard University · August 2023–May 2024</p>
+      <h2>Building question-and-answer datasets from public documents</h2>
+      <p>Advised by Dr. Gloria Washington</p>
+      <div class="paper-actions">
+        <details>
+          <summary>Abstract</summary>
+          <p>I built and evaluated question-and-answer datasets from publicly available military documents. I reviewed the sources and developed question-and-answer pairs grounded in their content. This work supported a broader research effort on explainable language models for decision support in military and emergency-response settings.</p>
+          <p>The broader project proposed comparing model training approaches and conducting a participant study to examine how people interpret critical information under pressure. My contribution focused on reviewing the source documents and constructing and evaluating the datasets.</p>
+        </details>
+      </div>
+    </div>
+  </article>
+</div>
